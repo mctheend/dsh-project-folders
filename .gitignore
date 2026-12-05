@@ -1,0 +1,12 @@
+# Dependencies. This bundle has none: DeepSeek Harness links the package into
+# the profile instead of installing anything here.
+node_modules/
+
+# Local scratch output
+tmp/
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

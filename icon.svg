@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Project folders">
+  <defs>
+    <linearGradient id="pf-folders-flap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4FB39C"/>
+      <stop offset="1" stop-color="#2E8573"/>
+    </linearGradient>
+  </defs>
+  <path d="M5.2 13.6C5.2 12.1 6.2 11.1 7.7 11.1H13.9C14.6 11.1 15.2 11.4 15.6 11.9L17.5 14.1H28.3C29.8 14.1 30.8 15.1 30.8 16.6V25.2C30.8 26.7 29.8 27.7 28.3 27.7H7.7C6.2 27.7 5.2 26.7 5.2 25.2Z" fill="#226B5D"/>
+  <rect x="13.2" y="8.8" width="10" height="12" rx="1.4" fill="#FFFFFF"/>
+  <rect x="4" y="16.4" width="28" height="10.2" rx="2.4" fill="url(#pf-folders-flap)"/>
+</svg>
