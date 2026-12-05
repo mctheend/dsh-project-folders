@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project folders",
+    "description": "Adds one system-prompt section that keeps the workspace root tidy: at the start of a project the model picks a short kebab-case name, creates that folder in the workspace, and writes every file of the project — sources, scripts, notes, data, temporary files, and generated output — inside it instead of the workspace root. It is guidance, not enforcement: the model can still write elsewhere when the user points at an existing path. While the bundle is on, the section (about 160 words) is sent with every request and costs that much prompt space. Turn the bundle off in Settings > Plugins > Installed to remove the section immediately; turn it back on and it returns without a restart."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "dsh-project-folders",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "bmte (https://github.com/mctheend)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mctheend/dsh-project-folders.git"
+  },
+  "homepage": "https://github.com/mctheend/dsh-project-folders#readme",
+  "bugs": {
+    "url": "https://github.com/mctheend/dsh-project-folders/issues"
+  },
+  "description": "Adds a system-prompt rule that gives every project its own folder inside the workspace, so the model stops dropping files into the workspace root. · 在系统提示词里加一条规则：每个项目在工作区里自建文件夹，文件不再散落到根目录。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "system-prompt",
+    "workspace",
+    "project-folder"
+  ]
+}

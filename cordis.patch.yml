@@ -1,0 +1,11 @@
+# Canonical row for this plugin. `plugin_manager` `install_bundle` links this package into the
+# profile and applies this patch, so this file is the active layer for a directory install.
+# Turning the bundle off in Settings > Plugins adds or drops this row; never mount the package a
+# second time from the profile's own cordis.patch.yml, or turning the bundle off would leave the
+# hand-written row behind.
+#
+# The prompt text is fixed by index.js. Anyone editing a profile patch can write
+# `enabled: false` on this row as a second switch; it registers no section at all.
+- insert:
+    - id: project-folders
+      name: 'dsh-project-folders'

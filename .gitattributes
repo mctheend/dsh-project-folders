@@ -1,0 +1,9 @@
+# Keep the repository and every checkout byte-identical: these files are read by
+# DeepSeek Harness and npm, so CRLF churn is never worth it.
+* text=auto eol=lf
+
+# Binary artwork stays untouched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
